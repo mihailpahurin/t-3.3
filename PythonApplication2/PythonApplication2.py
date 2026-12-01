@@ -17,5 +17,5 @@ else:
         summa += number #vahetatud + ja =
         kogus += 1
         b = b // 10
-    print("Arvus on", kogus ,"numbrit")#ma lisatun siin ,
+    print("Arvus on", kogus ,"numbrit")#ma lisatun siin , 
     print("Numbrite summa:", summa)
