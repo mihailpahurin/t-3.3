@@ -1,5 +1,5 @@
 print("*** Arvu numbrid ***")#ma kirjutan siin "
-#ma kustutan siin print()
+print()
 while True:
     try:
         arv = abs(int(input("Sisesta täisarv => ")))#ma sisesta siin )
