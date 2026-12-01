@@ -4,7 +4,7 @@ while True:
     try:
         arv = abs(int(input("Sisesta täisarv => ")))#ma sisesta siin )
         break
-    except ValueError:
+    except ValueError: #ma lisatun siin :
         print("See ei ole täisarv")
 if arv == 0:
     print("Nulliga pole mõtet midagi teha")
